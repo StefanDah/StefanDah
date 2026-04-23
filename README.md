@@ -1,16 +1,23 @@
-## Hi there 👋
+## Dr. Stefan Dahlhoff · Neuroscientist · Data & Computational Methods
 
-<!--
-**StefanDah/StefanDah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 Ulm, Germany &nbsp;|&nbsp; Open to work
 
-Here are some ideas to get you started:
+I build data pipelines and analytical workflows, most recently for high-dimensional neurophysiology data, now moving into life sciences industry and clinical research. My background is in neuroscience (PhD Leipzig, postdoc Würzburg), but the part I've always found most rewarding is the infrastructure: cleaning messy data, making pipelines reproducible, and extracting something meaningful from large datasets.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+After my postdoc I completed a Data Science bootcamp to sharpen my ML and Python skills and to build projects outside the academic context. I'm particularly interested in roles at the intersection of biology and data science.
+
+---
+
+**Tech** &nbsp; `Python` `MATLAB` `SQL` `Scikit-learn` `TensorFlow` `Git` `Jupyter`
+
+---
+
+**Selected projects**
+
+- **[MDN_DopaMeander_analysis](https://github.com/StefanDah/MDN_DopaMeander_analysis)** — end-to-end MATLAB pipeline for descending neuron activity analysis
+- **[human-clearance-prediction](https://github.com/StefanDah/human-clearance-prediction)** — predicting human drug clearance from molecular structure using ML regression
+- **[fMRI-Classification](https://github.com/StefanDah/fMRI-Classification)** — classifying healthy vs. mildly depressed patients from fMRI scan data
+
+---
+
+📧 stefan.dahlh@gmail.com &nbsp;|&nbsp; [LinkedIn](https://linkedin.com/in/stefan-dahlhoff)
