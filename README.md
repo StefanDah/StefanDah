@@ -2,7 +2,7 @@
 
 📍 Ulm, Germany &nbsp;|&nbsp; Open to work
 
-I build data pipelines and analytical workflows, most recently for high-dimensional neurophysiology data, now moving into life sciences industry and clinical research. My background is in neuroscience (PhD Leipzig, postdoc Würzburg), but the part I've always found most rewarding is the infrastructure: cleaning messy data, making pipelines reproducible, and extracting something meaningful from large datasets.
+I build data pipelines and analytical workflows, most recently for high-dimensional neurophysiology data, now moving into life sciences industry and clinical research. My background is in neuroscience, but the part I've always found most rewarding is the infrastructure: cleaning messy data, making pipelines reproducible, and extracting something meaningful from large datasets.
 
 After my postdoc I completed a Data Science bootcamp to sharpen my ML and Python skills and to build projects outside the academic context. I'm particularly interested in roles at the intersection of biology and data science.
 
